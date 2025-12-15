@@ -1,0 +1,47 @@
+{
+  "mcpServers": {
+    "dart": {
+      "command": "dart",
+      "args": [
+        "mcp-server"
+      ]
+    },
+    "firebase": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "firebase-tools@latest",
+        "experimental:mcp"
+      ]
+    }
+  },
+  "enabledTools": {
+    "dart": [
+      "launch_app",
+      "stop_app",
+      "list_devices",
+      "get_app_logs",
+      "list_running_apps",
+      "connect_dart_tooling_daemon",
+      "get_runtime_errors",
+      "hot_restart",
+      "hot_reload",
+      "get_widget_tree",
+      "get_selected_widget",
+      "set_widget_selection_mode",
+      "get_active_location",
+      "flutter_driver",
+      "pub_dev_search",
+      "dart_fix",
+      "dart_format",
+      "run_tests",
+      "create_project",
+      "pub",
+      "analyze_files",
+      "resolve_workspace_symbol",
+      "signature_help",
+      "hover"
+    ],
+    "firebase": []
+  }
+}
